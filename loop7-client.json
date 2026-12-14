@@ -1,1 +1,8 @@
-
+{
+  "client_id": "https://zareensumera021.github.io/loop7-oauth/loop7-client.json",
+  "client_name": "Loop7 QA",
+  "redirect_uris": ["https://sumera.qa.loop7.ai/api/v1/mcp-servers/oauth/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
